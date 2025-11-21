@@ -1,0 +1,13 @@
+
+DOCUMENT SIMILARITY REPORT
+
+Documents analyzed:
+web_doc_1.txt
+web_doc_2.txt
+web_doc_4.txt
+web_doc_3.txt
+web_doc_5.txt
+
+The cosine similarity matrix has been computed using TF-IDF vectorization.
+
+A heatmap has been saved as similarity_heatmap.png.
